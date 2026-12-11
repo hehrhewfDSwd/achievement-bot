@@ -1,0 +1,12 @@
+__pycache__/
+data/user_langs.json
+
+# Секреты
+.env
+.env.*
+!.env.example
+
+# Секреты
+.env
+.env.*
+!.env.example
